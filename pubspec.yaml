@@ -1,0 +1,57 @@
+name: runpoint_app_server
+description: A sample command-line application.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.4
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.9.0
+  el_dart:
+    git:
+      url: https://github.com/luoyi58624/el.git
+      path: packages/el_dart
+  el_storage:
+    git:
+      url: https://github.com/luoyi58624/el.git
+      path: packages/el_storage
+  aim_server:
+    git:
+      url: https://github.com/luoyi58624/aim.git
+      path: packages/aim_server
+  aim_server_static:
+    git:
+      url: https://github.com/luoyi58624/aim.git
+      path: packages/aim_server_static
+  aim_server_multipart:
+    git:
+      url: https://github.com/luoyi58624/aim.git
+      path: packages/aim_server_multipart
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+
+dependency_overrides:
+  el_dart:
+    git:
+      url: https://github.com/luoyi58624/el.git
+      path: packages/el_dart
+  el_storage:
+    git:
+      url: https://github.com/luoyi58624/el.git
+      path: packages/el_storage
+  aim_server:
+    git:
+      url: https://github.com/luoyi58624/aim.git
+      path: packages/aim_server
+  aim_server_static:
+    git:
+      url: https://github.com/luoyi58624/aim.git
+      path: packages/aim_server_static
+  aim_server_multipart:
+    git:
+      url: https://github.com/luoyi58624/aim.git
+      path: packages/aim_server_multipart
